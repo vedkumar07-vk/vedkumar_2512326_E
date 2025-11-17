@@ -1,0 +1,18 @@
+.toggle:checked~.sidebar{
+    display: none;
+
+}
+.toggle{
+    display: none;
+}
+.toggle:checked~ .open{
+    display: block;
+
+}
+.open{
+    display: none;
+
+}
+.toggle:checked~ .close{
+    display: none;
+}
